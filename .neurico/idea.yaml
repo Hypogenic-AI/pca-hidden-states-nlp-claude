@@ -1,0 +1,24 @@
+idea:
+  title: PCA on Hidden States
+  domain: nlp
+  hypothesis: 'Performing principal component analysis (PCA) on the hidden states
+    of large language models (LLMs) at every layer across a dataset will reveal the
+    most important dimensions in these representations and provide insight into what
+    these dimensions explain.
+
+    '
+  background:
+    description: 'If you just push a bunch of data through LLMs and you do PCA on
+      each of their hidden states at every layer, what do you learn? What are the
+      most important dimensions and what do they explain?
+
+      '
+  metadata:
+    author: Ari Holtzman
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/fqDdGRj7AdJLcwW6tQl1
+    idea_id: pca_on_hidden_states_20260322_192409_ebe9a2d4
+    created_at: '2026-03-22T19:24:09.652276'
+    status: submitted
+    github_repo_name: pca-hidden-states-nlp-claude
+    github_repo_url: https://github.com/Hypogenic-AI/pca-hidden-states-nlp-claude
